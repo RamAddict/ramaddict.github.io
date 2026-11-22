@@ -322,6 +322,14 @@ const now = [
     blurbEs: 'Ayuda a educadores de primera infancia a seguir el progreso, con análisis generados por IA.',
   },
   {
+    name: 'Plough & Pike',
+    to: '/playground/plough-and-pike',
+    status: 'wip',
+    stack: 'TypeScript · Babylon.js · Web Audio',
+    blurb: 'A medieval town-building and battle RTS in the browser. Every ware carried by hand.',
+    blurbEs: 'Un RTS medieval de aldeas y batallas en el navegador. Cada mercancía, llevada a mano.',
+  },
+  {
     name: 'TAPEOUT',
     to: '/playground/tapeout',
     status: 'wip',

@@ -14,6 +14,20 @@
     <section class="flex flex-col gap-4 rounded-3xl px-8 py-6">
       <hr class="mb-4 opacity-50" />
       <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+        <NuxtLink to="/playground/plough-and-pike">
+          <SpotlightCard
+            class="plough card flex aspect-video flex-col justify-center overflow-hidden border-base-content"
+          >
+            <div class="card-image-bg"></div>
+            <div class="card-content">
+              <h3 class="m-auto text-center text-2xl font-bold tracking-tighter">Plough &amp; Pike</h3>
+              <div class="absolute bottom-0">
+                <p>{{ es ? 'Un RTS medieval de aldeas y batallas' : 'A medieval town-building and battle RTS' }}</p>
+                <p class="text-xs">TypeScript + Babylon.js</p>
+              </div>
+            </div>
+          </SpotlightCard>
+        </NuxtLink>
         <NuxtLink to="/playground/padawan">
           <SpotlightCard
             class="padawan card flex aspect-video flex-col justify-center overflow-hidden border-base-content"
@@ -138,6 +152,12 @@ const { es } = useLang();
 
 .tapeout .card-image-bg {
   background-image: url('/playground/tapeout.png');
+  opacity: 0.2;
+}
+
+.plough .card-image-bg {
+  background-image: url('/playground/plough-and-pike.jpg');
+  background-position: center;
   opacity: 0.2;
 }
 
