@@ -1,7 +1,6 @@
 # Third-party notices
 
-Plough & Pike ships the following third-party software and fonts in its build. Everything else
-(code, sprites, terrain, music, sound) is original to this project.
+Plough & Pike includes the following third-party software, fonts, voice recordings and music samples.
 
 | Component                                          | Version | Licence                   | Source                                          |
 | -------------------------------------------------- | ------- | ------------------------- | ----------------------------------------------- |
@@ -12,6 +11,16 @@ Plough & Pike ships the following third-party software and fonts in its build. E
 The fonts are bundled unmodified and are not sold separately.
 
 ---
+
+## Soldier voices
+
+[Soldier Voice Acting](https://opengameart.org/content/soldier-voice-acting) by
+[kurt](https://opengameart.org/users/kurt), licensed under
+[Creative Commons Attribution 3.0 Unported](https://creativecommons.org/licenses/by/3.0/).
+
+The game uses excerpts from `unitselection.ogg`, `aknowledgement.ogg`, `battlecries.ogg` and
+`wounded.ogg`. The clips were trimmed, mixed to mono, filtered, levelled, faded, resampled
+and combined into a single recording. The adapted recording is distributed under the same licence.
 
 ## Babylon.js
 
