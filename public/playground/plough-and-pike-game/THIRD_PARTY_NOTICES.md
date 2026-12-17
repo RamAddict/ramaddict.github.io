@@ -17,6 +17,7 @@ The fonts are bundled unmodified and are not sold separately.
 The weapon passes, strikes, falls and short hit reactions in `combat.wav` were cut, filtered,
 layered and levelled from the following [CC0](https://creativecommons.org/publicdomain/zero/1.0/) recordings.
 
+- [Medieval sound effects – Weapon Textures](https://opengameart.org/content/medieval-sound-effects-weapon-textures) by Ben Jaszczak and Brian Nelson
 - [20 Sword Sound Effects](https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes) by [StarNinjas](https://opengameart.org/users/starninjas)
 - [Swishes Sound Pack](https://opengameart.org/content/swishes-sound-pack) by artisticdude
 - [Impact](https://opengameart.org/content/impact) by [Iwan 'qubodup' Gabovitch](https://opengameart.org/users/qubodup)
