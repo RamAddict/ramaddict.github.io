@@ -1,0 +1,9 @@
+Plough & Pike
+Copyright (c) 2026 ramaddict. All rights reserved.
+
+This repository is published so that its source can be read. No licence is granted to copy,
+modify, distribute, sell or create derivative works of this software, its art, music or
+sound, in whole or in part, without prior written permission from the copyright holder.
+
+Third-party components included in this repository or its builds are licensed under their
+own terms; see THIRD_PARTY_NOTICES.md.
