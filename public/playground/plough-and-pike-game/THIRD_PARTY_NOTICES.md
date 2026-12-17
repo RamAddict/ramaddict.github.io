@@ -20,7 +20,6 @@ layered and levelled from the following [CC0](https://creativecommons.org/public
 - [20 Sword Sound Effects](https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes) by [StarNinjas](https://opengameart.org/users/starninjas)
 - [Swishes Sound Pack](https://opengameart.org/content/swishes-sound-pack) by artisticdude
 - [Impact](https://opengameart.org/content/impact) by [Iwan 'qubodup' Gabovitch](https://opengameart.org/users/qubodup)
-- [Break pumpkin](https://opengameart.org/content/break-pumpkin) by TinyWorlds
 - [Hurt Sound Effects](https://opengameart.org/content/hurt-sound-effects) by EZduzziteh
 - [Grunts of male death and pain](https://opengameart.org/node/4089) by thebardofblasphemy
 
