@@ -24,15 +24,20 @@ layered and levelled from the following [CC0](https://creativecommons.org/public
 - [Hurt Sound Effects](https://opengameart.org/content/hurt-sound-effects) by EZduzziteh
 - [Grunts of male death and pain](https://opengameart.org/node/4089) by thebardofblasphemy
 
-## Soldier voices
+## Unit voices
+
+Selection, movement and attack lines were written for Plough & Pike and rendered offline
+with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) by hexgrad, using
+[kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx). Only the resulting audio
+ships with the game.
 
 [Soldier Voice Acting](https://opengameart.org/content/soldier-voice-acting) by
 [kurt](https://opengameart.org/users/kurt), licensed under
 [Creative Commons Attribution 3.0 Unported](https://creativecommons.org/licenses/by/3.0/).
 
-The game uses excerpts from `unitselection.ogg`, `aknowledgement.ogg`, `battlecries.ogg` and
-`wounded.ogg`. The clips were trimmed, mixed to mono, filtered, levelled, faded, resampled
-and combined into a single recording. The adapted recording is distributed under the same licence.
+The grunts and death cries at the end of `unitVoices.wav` are excerpts from
+`battlecries.ogg` and `wounded.ogg`. They were trimmed, mixed to mono, filtered,
+levelled, faded and resampled. These adapted excerpts retain the same licence.
 
 ## Babylon.js
 
