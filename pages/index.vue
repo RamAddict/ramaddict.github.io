@@ -85,13 +85,17 @@
         </div>
         <p v-if="es" class="text-2xl">
           De día trabajo en
-          <NuxtLink to="/work/iee" class="link">Impact Early Education</NuxtLink>.
+          <a href="https://impactearlyed.com/" class="link" target="_blank" rel="noopener noreferrer"
+            >Impact Early Education</a
+          >.
           De noche hago <NuxtLink to="/work/rooster" class="link">Rooster</NuxtLink> y juegos como
           <NuxtLink to="/playground/giga-spades" class="link">Giga Spades</NuxtLink>.
         </p>
         <p v-else class="text-2xl">
           By day I work at
-          <NuxtLink to="/work/iee" class="link">Impact Early Education</NuxtLink>.
+          <a href="https://impactearlyed.com/" class="link" target="_blank" rel="noopener noreferrer"
+            >Impact Early Education</a
+          >.
           By night I build <NuxtLink to="/work/rooster" class="link">Rooster</NuxtLink> and games like
           <NuxtLink to="/playground/giga-spades" class="link">Giga Spades</NuxtLink>.
         </p>
@@ -244,8 +248,8 @@ const reasons: { to: string; title: Copy; body: Copy; proof: Copy }[] = [
     to: '/work/iee',
     title: { en: 'I build for teachers', es: 'Desarrollo para docentes' },
     body: {
-      en: 'At Impact Early Education I work on Luma, an AI assistant that helps teachers see how each child is progressing over time.',
-      es: 'En Impact Early Education trabajo en Luma, un asistente de IA que ayuda a los docentes a seguir el progreso de cada niño.',
+      en: 'At Impact Early Education I work on Luma, an AI assistant that helps early childhood teachers work through classroom challenges.',
+      es: 'En Impact Early Education trabajo en Luma, un asistente de IA que orienta a docentes de educación inicial ante situaciones difíciles en el aula.',
     },
     proof: { en: 'Impact Early Education', es: 'Impact Early Education' },
   },
@@ -299,11 +303,11 @@ const reasons: { to: string; title: Copy; body: Copy; proof: Copy }[] = [
 const now = [
   {
     name: 'Impact Early Education',
-    to: '/work/iee',
+    to: 'https://impactearlyed.com/luma/',
     status: 'live',
     stack: 'FastAPI · Next.js · GCP · LLMs',
-    blurb: 'Helping early childhood educators track progress, with AI-generated insights.',
-    blurbEs: 'Ayuda a educadores de primera infancia a seguir el progreso, con análisis generados por IA.',
+    blurb: 'Luma gives early childhood teachers practical guidance when a classroom gets tricky.',
+    blurbEs: 'Luma ofrece consejos prácticos a docentes de educación inicial para el día a día en el aula.',
   },
   {
     name: 'Rooster',

@@ -14,33 +14,28 @@
       </h2>
       <p v-if="es">
         En Impact Early Education trabajo en Luma, una herramienta para docentes de educación inicial.
-        ¿Qué cambió para cada niño desde la última vez que su docente revisó su progreso?
+        Cuando un niño se frustra en clase, ¿qué puede hacer el docente en ese momento?
       </p>
       <p v-else>
         At Impact Early Education I work on Luma, a tool for early childhood educators.
-        What’s changed for each child since the last time their teacher checked in?
+        When a child gets frustrated in class, what can their teacher try right then?
       </p>
       <p v-if="es">
-        Luma usa modelos de lenguaje para resumir el progreso de cada niño. La interfaz está hecha
+        Luma usa modelos de lenguaje para sugerir estrategias al docente. La interfaz está hecha
         con Next.js y se conecta a una API en FastAPI que corre en Google Cloud.
       </p>
       <p v-else>
-        Luma uses language models to summarize each child’s progress. The Next.js interface
+        Luma uses language models to suggest strategies teachers can try. The Next.js interface
         talks to a FastAPI backend running on Google Cloud.
       </p>
     </section>
 
-    <div class="flex flex-col items-start gap-2">
-      <a
-        class="link text-xl hover:text-yellow-600"
-        href="https://impact-early-education.vercel.app/"
-        target="_blank"
-        rel="noopener noreferrer"
-      >{{ es ? 'Ingresar a Luma' : 'Sign in to Luma' }} &rarr;</a>
-      <p class="text-base opacity-75">
-        {{ es ? 'Necesitas una cuenta de tu escuela.' : 'You’ll need an account from your school.' }}
-      </p>
-    </div>
+    <a
+      class="link w-fit text-xl hover:text-yellow-600"
+      href="https://impactearlyed.com/luma/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >{{ es ? 'Conoce Luma' : 'Explore Luma' }} &rarr;</a>
   </main>
 </template>
 
