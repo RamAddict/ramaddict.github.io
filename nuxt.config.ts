@@ -14,6 +14,8 @@ export default defineNuxtConfig({
     url: 'https://ramaddict.github.io',
   },
 
+  // Keep existing bookmarks working without promoting the old case study.
+  sitemap: { exclude: ['/work/slick-plus'] },
   modules: [
     '@nuxtjs/tailwindcss',
     '@nuxt/fonts',

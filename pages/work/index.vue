@@ -14,32 +14,15 @@
       <h2 class="text-2xl">{{ es ? 'Trabajo reciente' : 'Most recent work' }}</h2>
       <hr class="mb-4 opacity-50" />
       <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
-        <div>
+        <NuxtLink to="/work/iee">
           <SpotlightCard class="card flex aspect-video flex-col justify-center border-base-content">
             <div class="card-content">
-              <h3 class="m-auto text-center text-3xl font-bold tracking-tighter">
+              <h3 class="m-auto text-center text-2xl font-bold tracking-tighter sm:text-3xl">
                 Impact Early Education
               </h3>
               <div class="absolute bottom-0">
-                <p>Impact Early Education</p>
-                <p class="text-xs">{{ es ? 'May 2026 - Actualidad · más pronto' : 'May 2026 - Present · more soon' }}</p>
-              </div>
-            </div>
-          </SpotlightCard>
-        </div>
-
-        <NuxtLink to="/work/slick-plus">
-          <SpotlightCard class="card flex aspect-video flex-col justify-center border-base-content">
-            <div class="card-content">
-              <NuxtImg
-                width="160"
-                src="/work/slick-plus-logo.svg"
-                alt="slick plus logo"
-                class="m-auto"
-              />
-              <div class="absolute bottom-0">
-                <p>Slick Plus</p>
-                <p class="text-xs">{{ es ? 'Mar 2024 - Actualidad' : 'Mar 2024 - Present' }}</p>
+                <p>{{ es ? 'Luma · Asistente para docentes' : 'Luma · Teaching assistant' }}</p>
+                <p class="text-xs">{{ es ? 'May 2026 - Actualidad' : 'May 2026 - Present' }}</p>
               </div>
             </div>
           </SpotlightCard>

@@ -75,6 +75,43 @@
         >{{ es ? 'Descargar' : 'Download' }}</a
       >
     </section>
+    <section class="flex flex-col gap-4">
+      <h2 class="text-3xl font-medium">
+        {{ es ? 'Mis extensiones para escritorio' : 'My desktop extensions' }}
+      </h2>
+      <div class="grid gap-4 sm:grid-cols-2">
+        <a
+          href="https://github.com/RamAddict/dj-ytdlp-source"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="rounded-lg border border-base-content/40 p-5 hover:border-yellow-600 focus-visible:ring-2 focus-visible:ring-yellow-600"
+        >
+          <h3 class="mb-2 text-xl font-bold">yt-dlp music ↗</h3>
+          <p class="text-lg">
+            {{
+              es
+                ? 'Pega un enlace de YouTube, SoundCloud o Spotify para añadir una canción a la cola de la cabina de DJ.'
+                : 'Paste a YouTube, SoundCloud or Spotify link to queue a track in the DJ booth.'
+            }}
+          </p>
+        </a>
+        <a
+          href="https://github.com/RamAddict/myinstants-source"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="rounded-lg border border-base-content/40 p-5 hover:border-yellow-600 focus-visible:ring-2 focus-visible:ring-yellow-600"
+        >
+          <h3 class="mb-2 text-xl font-bold">MyInstants ↗</h3>
+          <p class="text-lg">
+            {{
+              es
+                ? 'Convierte un enlace de MyInstants en un botón de sonido que todos en la sala pueden usar.'
+                : 'Turn a MyInstants link into a soundboard button everyone in the room can use.'
+            }}
+          </p>
+        </a>
+      </div>
+    </section>
   </main>
 </template>
 

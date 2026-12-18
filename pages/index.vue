@@ -84,16 +84,16 @@
           </div>
         </div>
         <p v-if="es" class="text-2xl">
-          De día construyo
-          <NuxtLink to="/work/slick-plus" class="link">Slick+</NuxtLink> con una startup irlandesa.
-          De noche, <NuxtLink to="/work/rooster" class="link">Rooster</NuxtLink> y demasiados
-          proyectos paralelos.
+          De día trabajo en
+          <NuxtLink to="/work/iee" class="link">Impact Early Education</NuxtLink>.
+          De noche hago <NuxtLink to="/work/rooster" class="link">Rooster</NuxtLink> y juegos como
+          <NuxtLink to="/playground/giga-spades" class="link">Giga Spades</NuxtLink>.
         </p>
         <p v-else class="text-2xl">
-          By day I'm building
-          <NuxtLink to="/work/slick-plus" class="link">Slick+</NuxtLink> with an Irish startup. By
-          night, <NuxtLink to="/work/rooster" class="link">Rooster</NuxtLink> and way too many side
-          projects.
+          By day I work at
+          <NuxtLink to="/work/iee" class="link">Impact Early Education</NuxtLink>.
+          By night I build <NuxtLink to="/work/rooster" class="link">Rooster</NuxtLink> and games like
+          <NuxtLink to="/playground/giga-spades" class="link">Giga Spades</NuxtLink>.
         </p>
         <a
           v-if="lastPush"
@@ -177,7 +177,7 @@
 
     <section class="hide-down-delay">
       <div class="flex flex-col gap-2">
-        <p class="pb-8 pt-16 text-2xl">
+        <div class="pb-8 pt-16 text-2xl">
           {{ es ? 'Encuéntrame en' : 'Find me on' }}
 
           <a target="_blank" href="https://www.linkedin.com/in/arthurbianco/" class="">
@@ -207,7 +207,7 @@
               class="!inline"
             /> </a
           >.
-        </p>
+        </div>
       </div>
     </section>
     <section>
@@ -218,8 +218,8 @@
 
 <script setup lang="ts">
 const frontValues = ['Nuxt', 'Angular', 'Nextjs', 'Svelte'];
-const backValues = ['Express', 'Spring', 'Nestjs'];
-const infras = ['AWS', 'Firebase', 'Supabase'];
+const backValues = ['FastAPI', 'Express', 'Spring', 'Nestjs'];
+const infras = ['GCP', 'AWS', 'Firebase', 'Supabase'];
 
 // intro only plays on the first visit; useState survives client-side navigation
 const introPlayed = useState('introPlayed', () => false);
@@ -241,22 +241,22 @@ const statusEs: Record<string, string> = {
 type Copy = { en: string; es: string };
 const reasons: { to: string; title: Copy; body: Copy; proof: Copy }[] = [
   {
-    to: '/work/slick-plus',
-    title: { en: 'I own the whole thing', es: 'Me hago cargo de todo' },
+    to: '/work/iee',
+    title: { en: 'I build for teachers', es: 'Desarrollo para docentes' },
     body: {
-      en: 'At Slick+ I went from the Figma mockups to the API to the AWS CDK and CI that deploy it. No hand-offs, no "not my layer".',
-      es: 'En Slick+ fui desde los diseños en Figma hasta la API, el AWS CDK y el CI que la despliega. Sin pasar la pelota, sin "esa capa no es mía".',
+      en: 'At Impact Early Education I work on Luma, an AI assistant that helps teachers see how each child is progressing over time.',
+      es: 'En Impact Early Education trabajo en Luma, un asistente de IA que ayuda a los docentes a seguir el progreso de cada niño.',
     },
-    proof: { en: 'Slick+', es: 'Slick+' },
+    proof: { en: 'Impact Early Education', es: 'Impact Early Education' },
   },
   {
-    to: '/work/slick-plus',
-    title: { en: 'I fix the "won\'t fix" bugs', es: 'Arreglo los bugs "sin solución"' },
+    to: '/playground/giga-spades',
+    title: { en: 'I measure before I optimize', es: 'Mido antes de optimizar' },
     body: {
-      en: "Videos recorded in Chrome couldn't be seeked and S3 wouldn't stream them. Chromium marked it won't fix; I re-encoded everything into adaptive HLS with a Lambda.",
-      es: 'Los videos grabados en Chrome no se podían adelantar y S3 no los transmitía. Chromium lo marcó como "no se arreglará"; yo lo resolví re-codificando todo a HLS adaptativo con una Lambda.',
+      en: 'I sped up Giga Spades by skipping empty space when drawing the map. I checked all 921,600 pixels in a test scene against the original.',
+      es: 'Aceleré Giga Spades al saltar el espacio vacío al dibujar el mapa. Comparé los 921.600 píxeles de una escena de prueba con la original.',
     },
-    proof: { en: 'The video saga', es: 'La saga del video' },
+    proof: { en: 'Giga Spades', es: 'Giga Spades' },
   },
   {
     to: '/work/nbisjs',
@@ -298,12 +298,12 @@ const reasons: { to: string; title: Copy; body: Copy; proof: Copy }[] = [
 
 const now = [
   {
-    name: 'Slick+',
-    to: '/work/slick-plus',
+    name: 'Impact Early Education',
+    to: '/work/iee',
     status: 'live',
-    stack: 'Angular · NestJS · AWS',
-    blurb: 'Bite-sized video for knowledge sharing at work. Full stack, from Figma to the CDK.',
-    blurbEs: 'Videos cortos para compartir conocimiento en el trabajo. Full stack, de Figma al CDK.',
+    stack: 'FastAPI · Next.js · GCP · LLMs',
+    blurb: 'Helping early childhood educators track progress, with AI-generated insights.',
+    blurbEs: 'Ayuda a educadores de primera infancia a seguir el progreso, con análisis generados por IA.',
   },
   {
     name: 'Rooster',
@@ -314,12 +314,12 @@ const now = [
     blurbEs: 'Salas de voz estilo Discord, soundboard y cabina de DJ, sobre Matrix. Código abierto.',
   },
   {
-    name: 'Impact Early Education',
-    to: 'https://impact-early-education.vercel.app',
+    name: 'Giga Spades',
+    to: '/playground/giga-spades',
     status: 'live',
-    stack: 'FastAPI · Next.js · GCP · LLMs',
-    blurb: 'Helping early childhood educators track progress, with AI-generated insights.',
-    blurbEs: 'Ayuda a educadores de primera infancia a seguir el progreso, con análisis generados por IA.',
+    stack: 'Rust · Bevy · WebGPU',
+    blurb: 'A multiplayer voxel shooter in your browser. Build a fort with friends, then dig through theirs.',
+    blurbEs: 'Un juego de disparos multijugador en el navegador. Construye un fuerte con amigos y cava un túnel hasta el del rival.',
   },
   {
     name: 'Plough & Pike',
