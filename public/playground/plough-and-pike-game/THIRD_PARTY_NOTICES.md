@@ -1,6 +1,6 @@
 # Third-party notices
 
-Plough & Pike includes the following third-party software, fonts, voice recordings and music samples.
+Plough & Pike includes the following third-party software, fonts, sound effects, voice recordings and music samples.
 
 | Component                                          | Version | Licence                   | Source                                          |
 | -------------------------------------------------- | ------- | ------------------------- | ----------------------------------------------- |
@@ -11,6 +11,22 @@ Plough & Pike includes the following third-party software, fonts, voice recordin
 The fonts are bundled unmodified and are not sold separately.
 
 ---
+
+## Village and interface sounds
+
+The mixes in `village.wav` use excerpts from the following [CC0](https://creativecommons.org/publicdomain/zero/1.0/) sources.
+The sounds were trimmed, filtered, layered, retimed and levelled for the game.
+
+- [Impact Sounds](https://www.kenney.nl/assets/impact-sounds) and [RPG Audio](https://www.kenney.nl/assets/rpg-audio) by Kenney
+- [100 CC0 Metal and Wood SFX](https://opengameart.org/content/100-cc0-metal-and-wood-sfx) by rubberduck
+- [Tree Chop, Fall, Thud](https://opengameart.org/content/tree-chop-fall-thud) by kheetor
+- [Blacksmith's Hammer](https://opengameart.org/content/blacksmiths-hammer) by VishwaJai
+- [Saw or Wood Impact](https://opengameart.org/content/saw-or-wood-impact) by [StarNinjas](https://opengameart.org/users/starninjas)
+- [Shovel Sound](https://opengameart.org/content/shovel-sound) by themightyglider, derived from [RavenWolfProds](https://freesound.org/people/RavenWolfProds/sounds/503672/)
+- [Fire Crackling](https://opengameart.org/content/fire-crackling) and [Scrapes](https://opengameart.org/content/scrapes) by AntumDeluge
+- [Ambient Bird Sounds](https://opengameart.org/content/ambient-bird-sounds) by isaiah658 and [Bird Chirping Sounds](https://opengameart.org/content/bird-chirping-sounds) by syncopika
+- [Generic Horn Sound](https://opengameart.org/content/their-coming-generic-horn-sound) by StumpyStrust
+- [Swishes Sound Pack](https://opengameart.org/content/swishes-sound-pack) by artisticdude
 
 ## Combat sounds
 
