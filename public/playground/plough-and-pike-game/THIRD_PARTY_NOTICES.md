@@ -332,13 +332,14 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ## Music samples
 
-`public/assets/audio/music/town.ogg` and `war.ogg` are rendered from Walzer songs
-(`tools/walzer/`) and contain these recorded instruments:
+The files in `public/assets/audio/music/` (`town`, `war`, `menu`, `map`, `town2`, `town3`,
+`war2`, `war3`, `victory`, `defeat`) are rendered from Walzer songs (`tools/walzer/`) and
+contain these recorded instruments:
 
 | Sounds | Source | Licence |
 | --- | --- | --- |
-| fiddle, recorder, viola, cello, contrabass, bagpipe, shawm (shanai), trombone, trumpet | FluidR3 GM soundfont by Frank Wen, via [webaudiofontdata](https://github.com/felixroos/webaudiofontdata) | MIT |
-| harp, psaltery, strumstick, handbells, frame drum, tambourine, timpani, bass drum | [Versilian Community Sample Library](https://github.com/sgossner/VCSL) | CC0 |
+| fiddle, recorder, viola, cello, contrabass, bagpipe, shawm (shanai), trombone, trumpet, dulcimer | FluidR3 GM soundfont by Frank Wen, via [webaudiofontdata](https://github.com/felixroos/webaudiofontdata) | MIT |
+| harp, psaltery, strumstick, handbells, tubular bells, soprano recorder, frame drum, tambourine, rope-tension snare, timpani (and roll), bass drums | [Versilian Community Sample Library](https://github.com/sgossner/VCSL) | CC0 |
 | choir syllables (voxAh, voxOh) | [Freesound, f-r-a-g-i-l-e](https://freesound.org/people/f-r-a-g-i-l-e/sounds/571242/) | CC0 |
 | march snare (`sd`) | [uzu-drumkit](https://github.com/tidalcycles/uzu-drumkit) | Unlicense |
 
