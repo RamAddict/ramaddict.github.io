@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-40 -38 80 76" fill="#efbf67">
+  <defs>
+    <g id="ear">
+      <path d="M0-35Q-4-30 0-26Q4-30 0-35M-5-30Q-5-24-.5-23Q-1-28-5-30M5-30Q5-24 .5-23Q1-28 5-30M-5-25Q-5-19-.5-18Q-1-23-5-25M5-25Q5-19 .5-18Q1-23 5-25M-5-20Q-5-14-.5-13Q-1-18-5-20M5-20Q5-14 .5-13Q1-18 5-20"/>
+      <path d="M0-17V11" stroke="#efbf67" stroke-width="1.3"/>
+    </g>
+  </defs>
+  <use href="#ear"/>
+  <use href="#ear" transform="rotate(-22 0 10) translate(-2 3)"/>
+  <use href="#ear" transform="rotate(22 0 10) translate(2 3)"/>
+  <use href="#ear" transform="rotate(-45 0 10) translate(-4 6)"/>
+  <use href="#ear" transform="rotate(45 0 10) translate(4 6)"/>
+  <path d="M-9 9Q-15-5-25-9Q-16-8-6 8L-3 10Q-13 10-20 5Q-15 6-9 9M9 9Q15-5 25-9Q16-8 6 8L3 10Q13 10 20 5Q15 6 9 9M-10 10Q-1 13 10 10L9 14Q0 17-9 14ZM-1 17L1 17L2 32H-2ZM-3 17L-4 33L-8 32L-5 17ZM-7 16L-10 31L-16 29L-9 16ZM3 17L4 33L8 32L5 17ZM7 16L10 31L16 29L9 16Z"/>
+</svg>
